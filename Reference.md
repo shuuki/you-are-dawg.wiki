@@ -1,2 +1,3 @@
+### FUN STUFF
 
-something fun: http://caspervonb.com/archive/javascript-game-development-game-states/
+http://caspervonb.com/archive/javascript-game-development-game-states/
