@@ -1,3 +1,3 @@
 Welcome to the you-are-dawg wiki!
 
-[[begin|begin]]
+[[Reference|Reference]]
