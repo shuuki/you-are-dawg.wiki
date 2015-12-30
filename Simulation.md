@@ -1,4 +1,4 @@
-### LAND
+### [[LAND]]
 
 1. **Elevation**
   - start with a coarse noise map, from high to low
@@ -9,7 +9,7 @@
   - Firmament
     - Sun
     - Moon
-  - Weather
+  - [[Weather]]
     - Wind
     - Humidity
     - Cloud Cover
@@ -18,7 +18,7 @@
     - calculated by weather and motion of the firmament over time
     - light is measured in hours per year, averaged per day or season
 4. **Actors**
-  - Plants
+  - [[Plants]]
     - tend to favor certain climes, elevations, materials, elevations
     - live and die based on climate over time
   - Animals
