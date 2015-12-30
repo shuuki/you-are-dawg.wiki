@@ -12,6 +12,7 @@
 - [[Stats|Stats]]
 - [[Actions|Actions]]
 - [[Combat|Combat]]
+  - [[Example Fight|Example Fight]]
 - [[NPCs|NPCs]]
 - [[Dialog|Dialog]]
 - [[Interactions|Interactions]]
