@@ -24,13 +24,13 @@ This will heavily rely on data from the _YOU ARE DAWG_ [**Spreadsheet on Google 
 - [[Dialog|Dialog]]
 - [[Interactions|Interactions]]
 - **[[Quests|Quests]]**
-  - [[Stray|Stray]]
+  - Stray
     - randomized quests for survival
-  - [[Storyline|Storyline]]
+  - Storyline
     - chapters in the biography of dawg
-  - [[Dreams|Dreams]]
+  - Dreams
     - special stories only revealed during sleep
-  - [[Achievements|Achievements]]
+  - Achievements
     - hidden quests to mark all sorts of accomplishments
 - [[Items|Items]]
 - [[Resources|Resources]]
