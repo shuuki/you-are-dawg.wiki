@@ -7,27 +7,28 @@ This will heavily rely on data from the _YOU ARE DAWG_ [**Spreadsheet on Google 
 
 ### INDEX
 
-- [[Simulation|Simulation]]
-- [[Climate|Climate]]
-- [[Time|Time]]
-- [[Firmament|Firmament]]
-- [[Sun and Moon|Sun and Moon]]
-- [[Weather|Weather]] 
-- [[Landscape|Landscape]]
-- [[Architecture|Architecture]]
-- [[Locations|Locations]]
-- [[Stats|Stats]]
-- [[Actions|Actions]]
-- [[Combat|Combat]]
-  - [[Example Fight|Example Fight]]
-- [[NPCs|NPCs]]
-- [[Dialog|Dialog]]
-- [[Interactions|Interactions]]
-- **[[Quests|Quests]]**
+- **[[Simulation]]**
+  - [[Time]]
+  - [[Firmament]]
+    - [[Sun and Moon]]
+  - [[Climate]]
+    - [[Weather]] 
+  - **[[Landscape]]**
+    - [[Resources]]
+    - [[Items]]
+    - [[Architecture]]
+    - [[Locations]]
+- **[[Player]]**
+  - [[Stats]]
+  - [[Actions]]
+- **[[NPCs]]**
+- **[[Interactions]]**
+  - [[Combat]]
+    - [[Example Fight]]
+  - [[Dialog]]
+- **[[Quests]]**
   - Stray: randomized quests for survival
   - Story: chapters in the biography of dawg
   - Dreams: special stories only revealed during sleep
-  - Achievements: hidden quests to mark all sorts of accomplishments
-- [[Items|Items]]
-- [[Resources|Resources]]
-- [[Research|Research]]
+  - Achievements: mark any sort of accomplishments
+- [[Research]]
