@@ -1,3 +1,5 @@
+Actions are things dawg can do in the world. Some have costs, some have effects, some only appear in dialog or combat. 
+
 **Friendly**
 
 | Verb      | Cost | 
@@ -5,6 +7,7 @@
 | lick      | 0    | 
 | wag tail  | 1    | 
 | roll over | 1    | 
+| heel      | 1    | 
 
 **Neutral**
 
@@ -21,7 +24,6 @@
 | trade     | 1    | 
 | eat       | 1    | 
 | mate      | 5    | 
-| heel      | 1    | 
 | lunge     | 3    | 
 | consume   | 2    | 
 | defecate  | 1    | 
