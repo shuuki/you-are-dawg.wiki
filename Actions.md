@@ -1,6 +1,6 @@
-Actions are things dawg can do in the world. Some have costs, some have effects, some only appear in dialog or combat. 
+Actions are things dawg can do in the world. Some have costs, some have effects, some only appear in dialog or combat. Dawg can be [Friendly](#friendly), [Neutral](#neutral), [Aggressive](#aggressive), and [Fearful](#fearful)
 
-**Friendly**
+### Friendly
 
 | Verb      | Cost | 
 |-----------|------| 
@@ -9,7 +9,7 @@ Actions are things dawg can do in the world. Some have costs, some have effects,
 | roll over | 1    | 
 | heel      | 1    | 
 
-**Neutral**
+### Neutral
 
 | Verb      | Cost | 
 |-----------|------| 
@@ -36,7 +36,7 @@ Actions are things dawg can do in the world. Some have costs, some have effects,
 | whine     | 0    | 
 
 
-**Aggressive**
+### Aggressive
 
 | Verb      | Cost | 
 |-----------|------| 
@@ -47,7 +47,7 @@ Actions are things dawg can do in the world. Some have costs, some have effects,
 | hump      | 2    | 
 
 
-**Fearful**
+### Fearful
 
 | Verb      | Cost | 
 |-----------|------| 
@@ -55,5 +55,4 @@ Actions are things dawg can do in the world. Some have costs, some have effects,
 | whimper   | 0    | 
 | yelp      | 0    | 
 | squeal    | 1    | 
-
 
