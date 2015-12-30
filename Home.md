@@ -30,5 +30,5 @@ This will heavily rely on data from the _YOU ARE DAWG_ [**Spreadsheet on Google 
   - Stray: randomized quests for survival
   - Story: chapters in the biography of dawg
   - Dreams: special stories only revealed during sleep
-  - Achievements: mark any sort of accomplishments
+  - Achievements: mark any sort of accomplishment
 - [[Research]]
