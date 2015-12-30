@@ -27,3 +27,4 @@
     - hidden quests to mark all sorts of accomplishments
 - [[Items|Items]]
 - [[Resources|Resources]]
+- [[Research|Research]]
