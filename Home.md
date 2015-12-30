@@ -1,3 +1,3 @@
-Welcome to the you-are-dawg wiki!
+# VERY DAWG, SUCH WORLD BUILDING. WOW.
 
-[[Reference|Reference]]
+[[Simulation|Simulation]]
