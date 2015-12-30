@@ -1,4 +1,4 @@
-# SUCH WORLD BUILDING. WOW.
+# WOW, MUCH WORLD BUILDING.
 
 - [[Simulation|Simulation]]
 - [[Climate|Climate]]
