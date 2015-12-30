@@ -1,4 +1,4 @@
-# VERY DAWG, SUCH WORLD BUILDING. WOW.
+# SUCH WORLD BUILDING. WOW.
 
 - [[Simulation|Simulation]]
 - [[Climate|Climate]]
