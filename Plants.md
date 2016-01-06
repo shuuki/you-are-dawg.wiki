@@ -4,6 +4,7 @@ A consumer of entropy and nutrients a provider of calories, shade, and stability
 + [Fungus](#fungus)
 + [Trees](#trees)
 + [Succulents](#succulents)
++ [Grasses](#grasses)
 + [Algae](#algae)
 
 ### Fungus
@@ -14,6 +15,9 @@ Trees are few and far between in the wastes. A far cry from a forest, most trees
 
 ### Succulents
 A sturdy survivor, succulents require little water and can survive in loose, arid terrain.
+
+### Grasses
+Thrive even in areas without good topsoil. Evolved later than trees, grasses have sturdy jointed stems and small flowers that can be pollinated by the wind. 
 
 ### Algae
 From the beginnings of life, algae has been a fit organism in water environments. With water scare or irradiated, most of the algae is toxic.
