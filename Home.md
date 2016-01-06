@@ -10,3 +10,5 @@ Dawg is dawg. We don't hold truck with no anthropomorphization round here.
 [**Collection on Google+**](https://plus.google.com/collection/seYX8)
 
 [TSV to Markdown tool](https://donatstudios.com/CsvToMarkdownTable)
+
+![doge says follow your dreams](https://s3-us-west-2.amazonaws.com/s.cdpn.io/102827/18361-doge-follow-your-dreams.jpg)
