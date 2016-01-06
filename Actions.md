@@ -182,3 +182,4 @@ dawg devours bandit.
 (some choice where you get to eat the humans you kill. nom nom nom.)
 
 
+![doge is the winner](https://s3-us-west-2.amazonaws.com/s.cdpn.io/102827/doge-of-duty.jpg)
