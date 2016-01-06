@@ -1,0 +1,28 @@
+### INDEX
+
+- **[[Simulation]]**
+  - [[Time]]
+  - [[Firmament]]
+    - [[Sun and Moon]]
+  - [[Climate]]
+    - [[Weather]] 
+  - **[[Landscape]]**
+    - [[Resources]]
+    - [[Items]]
+    - [[Architecture]]
+    - [[Locations]]
+- **[[Player]]**
+  - [[Stats]]
+  - [[Actions]]
+- **[[NPCs]]**
+- **[[Interactions]]**
+  - [[Combat]]
+    - [[Example Fight]]
+  - [[Dialog]]
+- **[[Quests]]**
+  - Stray: randomized quests for survival
+  - Story: chapters in the biography of dawg
+  - Dreams: special stories only revealed during sleep
+  - Achievements: mark any sort of accomplishment
+- [[Research]]
+  - [[All About Dogs]]
