@@ -7,3 +7,9 @@
 3. Late game -- as your player skill and character skill progress, this area should offer payoffs greater than any previously seen. Depending on narrative choices and what track of character development you've focused on, this is where more specialized tasks are done and the rarest of resources can be found. The time of choosing your identity is past, this is where you reach the epoch of your experience. Whatever big thing you've been searching for, you'll find it here (or find that the princess is indeed in another castle). Ultimate choices are offered, and if taken will alter the game state irrevocably. Some will end the game, some will allow its continuation in an altered state. Again, as a player, this is a time you'll remember more vividly than the midgame, so it's important to provide some kind of satisfaction in areas you've focused on throughout the game.  
 
 ---
+
+
+there's gonna be images here 
+
+[[https://github.com/username/repository/blob/master/img/octocat.png|alt=octocat]]
+ Contact a human
